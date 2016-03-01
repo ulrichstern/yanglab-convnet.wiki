@@ -17,17 +17,17 @@ If you check out yanglab-convnet, you get the following directories
   * [cuda-convnet](../tree/master/cuda-convnet)
     * contains all the files in cuda-convnet that we modified
     * after you got cuda-convnet working (Alex has good documentation for this), you should replace the cuda-convnet files with the files in this directory
-  * onsubs
+  * [onsubs](../tree/master/onsubs)
     * our scripts, see Overview of code below for details
     * you have to customize the paths used by the scripts for your situation
-  * onsubs-data
+  * [onsubs-data](../tree/master/onsubs-data)
     * data we used in the paper -- images labeled with whether flies (_Drosophila_, the "system" we study in our lab) are "on" or "off" egg-laying substrates
     * V0-7: 36 batches with 600 images each
       * used for training and validation
     * V0-7\_test: 9 batches with 600 images each
       * used for test
       * note: the test batches are 1-9; batches 10-36 in this directory are just copied from V0-7 to keep the layout identical
-  * onsubs-layers
+  * [onsubs-layers](../tree/master/onsubs-layers)
     * our cuda-convnet layer definition and layer parameter files
       * the former defines the CNN architecture, the latter the learning parameters
     * used for the paper: 3c2f-2.cfg (3 conv, 2 fc layers) and 3c2f-2-params.cfg
@@ -36,13 +36,13 @@ If you check out yanglab-convnet, you get the following directories
 
 Note: each script below can be called with "-h" to see all command-line options.
 
-#### onSubstrate.py
+#### [onSubstrate.py](../blob/master/onsubs/onSubstrate.py)
   * we used this script to generate the labeled data (provided in onsubs-data directory) from our fly videos
     * it has a very simple UI to allow human labeling
   * you need to run this script only if you want to generate labeled data yourself
     * since the fly videos are large (~ 1GB each), they would have gotten use over Google's quota, and we did not include them in yanglab-convnet
 
-#### autoCc.py
+#### [autoCc.py](../blob/master/onsubs/autoCc.py)
   * automates training of multiple nets
     * autoCc stands for "automate cuda-convnet," so this script calls cuda-convnet (both convnet.py and shownet.py)
     * each training results in an _experiment_ directory with
@@ -57,10 +57,10 @@ Note: each script below can be called with "-h" to see all command-line options.
     * has model averaging (including the bootstrap) and data augmentation for test
     * error rates are calculated based on the prediction files
 
-#### classify.py
+#### [classify.py](../blob/master/onsubs/classify.py)
   * classifies "on"/"off" substrate for each fly and frame in a fly video
     * calls cuda-convnet's shownet.py to generate predictions
     * uses positional information from [Ctrax](http://ctrax.sourceforge.net/) (the tracking software we use) to crop small fly images (with fly in center) from the full frame
 
-#### analyze.py
+#### [analyze.py](../blob/master/onsubs/analyze.py)
   * fly behavior analysis based on Ctrax trajectories and classify.py's "on"/"off" classification
