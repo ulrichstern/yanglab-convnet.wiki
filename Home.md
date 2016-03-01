@@ -8,7 +8,7 @@ See our paper [Analyzing animal behavior via classifying each video frame using 
 
 In a nutshell, our code allows you to classify each frame of a video using convolutional neural networks (CNNs).  The CNNs are implemented by Alex Krizhevsky's [cuda-convnet](http://code.google.com/p/cuda-convnet/).  Our code has two parts
 * it extends cuda-convnet with two additional image transformations for data augmentation
-* it executes cuda-convnet scripts (e.g., to train CNNs), generates data files (with images, both human-labeled for training and non-labeled for having cuda-convnet predict) that cuda-convnet can read, and analyzes behavior.
+* it executes cuda-convnet scripts (e.g., to train CNNs), generates data files (with images) that cuda-convnet can read (both for training and predicting), and analyzes behavior.
 
 ## Installation
 
