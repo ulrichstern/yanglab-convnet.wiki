@@ -1,5 +1,7 @@
 # yanglab-convnet
 
+This project was originally on [Google Code](https://code.google.com/p/yanglab-convnet/).  Hope GitHub will prove more reliable.
+
 ## Background
 
 See our paper [Analyzing animal behavior via classifying each video frame using convolutional neural networks](http://www.nature.com/articles/srep14351) for what we used the code in this project for.
