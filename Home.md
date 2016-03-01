@@ -14,7 +14,7 @@ Instead of detailed installation instructions, the following gives an overview o
 
 ### yanglab-convnet directories
 If you check out yanglab-convnet, you get the following directories
-  * cuda-convnet
+  * [cuda-convnet](../tree/master/cuda-convnet)
     * contains all the files in cuda-convnet that we modified
     * after you got cuda-convnet working (Alex has good documentation for this), you should replace the cuda-convnet files with the files in this directory
   * onsubs
