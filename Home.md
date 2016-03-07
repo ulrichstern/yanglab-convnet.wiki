@@ -62,7 +62,7 @@ Note: each script below can be called with "-h" to see all command-line options.
 #### [classify.py](../blob/master/onsubs/classify.py)
   * classifies "on"/"off" substrate for each fly and frame in a fly video
     * calls cuda-convnet's shownet.py to generate predictions
-    * uses positional information from [Ctrax](http://ctrax.sourceforge.net/) (the tracking software we use) to crop small fly images (with the fly in center) from the full frame
+    * uses positional information from [Ctrax](http://ctrax.sourceforge.net/) (the tracking software we use) to crop small fly images (with the fly in the center) from the full frame
 
 #### [analyze.py](../blob/master/onsubs/analyze.py)
   * fly behavior analysis based on Ctrax trajectories and classify.py's "on"/"off" classification
