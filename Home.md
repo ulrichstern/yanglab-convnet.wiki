@@ -10,7 +10,7 @@ We used this project to automatically determine whether _Drosophila_ were "on" o
 
 The CNNs are implemented by Alex Krizhevsky's [cuda-convnet](http://code.google.com/p/cuda-convnet/); our code has two parts
 * it extends cuda-convnet with two additional image transformations for data augmentation
-* it has several scripts that automate the behavior analysis.  Most of the scripts interact with cuda-convnet, by executing cuda-convnet scripts (e.g., to train CNNs) or generating data files (with images) that cuda-convnet can read (both for training and predicting).
+* it has several Python "scripts."  Most of the scripts interact with cuda-convnet, by executing cuda-convnet scripts (e.g., to train CNNs) or generating data files (with images) that cuda-convnet can read (both for training and predicting).
 
 ## Installation
 
