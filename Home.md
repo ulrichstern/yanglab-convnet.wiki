@@ -4,11 +4,13 @@ This project was originally on [Google Code](https://code.google.com/p/yanglab-c
 
 ## Background
 
-See our paper [Analyzing animal behavior via classifying each video frame using convolutional neural networks](http://www.nature.com/articles/srep14351) for what we used the code in this project for.
+We used this project to automatically determine whether _Drosophila_ were "on" or "off" egg-laying substrates for each frame of our fly videos, see sample classifications below and our [paper](http://www.nature.com/articles/srep14351) for details.  The code uses convolutional neural networks (CNNs) to learn the "on"/"off" classification task, which should make the code applicable to other tasks with relatively few changes.  We got the CNNs to an error rate of only 0.07% on our task (about human performance level).  Without automation, our task is prohibitively labor intensive due to the huge number of frames in a video.
 
-In a nutshell, our code allows you to classify each frame of a video using convolutional neural networks (CNNs).  The CNNs are implemented by Alex Krizhevsky's [cuda-convnet](http://code.google.com/p/cuda-convnet/).  Our code has two parts
+[[sample_classifications.png]]
+
+The CNNs are implemented by Alex Krizhevsky's [cuda-convnet](http://code.google.com/p/cuda-convnet/); our code has two parts
 * it extends cuda-convnet with two additional image transformations for data augmentation
-* it executes cuda-convnet scripts (e.g., to train CNNs), generates data files (with images) that cuda-convnet can read (both for training and predicting), and analyzes behavior.
+* it has several scripts that automate the behavior analysis.  Most of the scripts interact with cuda-convnet, by executing cuda-convnet scripts (e.g., to train CNNs) or generating data files (with images) that cuda-convnet can read (both for training and predicting).
 
 ## Installation
 
@@ -23,7 +25,7 @@ If you check out yanglab-convnet, you get the following directories
     * our scripts, see Overview of code below for details
     * you have to customize the paths used by the scripts for your situation
   * [onsubs-data](../tree/master/onsubs-data)
-    * data we used in the paper -- images labeled with whether flies (_Drosophila_, the "system" we study in our lab) are "on" or "off" egg-laying substrates
+    * data we used in the paper -- images labeled with whether flies are "on" or "off" egg-laying substrates
     * V0-7: 36 batches with 600 images each
       * used for training and validation
     * V0-7\_test: 9 batches with 600 images each
