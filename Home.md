@@ -20,7 +20,12 @@ Instead of detailed installation instructions, the following gives an overview o
 If you check out yanglab-convnet, you get the following directories
   * [cuda-convnet](../tree/master/cuda-convnet)
     * contains all the files in cuda-convnet that we modified
-    * after you got cuda-convnet working (Alex has good documentation for this), you should replace the cuda-convnet files with the files in this directory
+    * after you got Alex's cuda-convnet working (Alex has good documentation for this), you should replace the cuda-convnet files with the files in this directory
+      * note (3/10/2016)
+        * Alex's cuda-convnet was hosted on Google Code, which is shutting down, so I exported the code to GitHub ([ulrichstern/cuda-convnet](https://github.com/ulrichstern/cuda-convnet))
+        * the documentation is now [here](https://github.com/ulrichstern/cuda-convnet/blob/wiki/ProjectHome.md) 
+        * for my install on Ubuntu 12.04, this [gist](https://gist.github.com/weilinear/4180952) was required.  (The link used to be in the documentation comments on Google Code, which [did not get exported to GitHub](https://code.google.com/p/support-tools/issues/detail?id=180).)
+        * I may make my changes work with Alex's [cuda-convnet2](https://github.com/akrizhevsky/cuda-convnet2), but cannot promise a time yet
   * [onsubs](../tree/master/onsubs)
     * our scripts, see Overview of code below for details
     * you have to customize the paths used by the scripts for your situation
